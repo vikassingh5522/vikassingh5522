@@ -3,7 +3,7 @@
 
 🚀  Full Stack Developer | AI-Integrated Developer
 
-![alt text](video.gif)
+<!-- ![alt text](video.gif) -->
 
 ---
 
@@ -25,7 +25,7 @@ I'm a **Backend-Focused Full Stack Developer** passionate about building scalabl
 **Backend Engineering | Scalable Systems | Docker | AWS Deployment | DevOps | AI Integration**
 
 
-<!-- ![alt text](github-contribution-animation.svg) -->
+![alt text](github-contribution-animation.svg)
 
 
 ## 🏆 Achievements  
